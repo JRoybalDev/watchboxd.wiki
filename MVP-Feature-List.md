@@ -1,71 +1,59 @@
 # MVP Feature List
 
-## Watchboxd, a Letterboxd clone, is a website where users can view film information, create watch lists and like films.
+Watchboxd, a Letterboxd clone, is a website where users can view film information, create watch lists and like films.
 
-### > New Profile Creation (Users and Members)
-#### Users are account types that can view the site, create watch lists and like films. (Normal user account)
-#### Members are account types that can add films to the site and change other film's details. (Admin account)
+## New Profile Creation (Users and Members)
+Users are account types that can view the site, create watch lists and like films. (Normal user account)
+Members are account types that can add films to the site and change other film's details. (Admin account)
 * Users and Members can sign up, login and logout.
 * Users and Members can use a demo login to try the site.
 * Users can't use any of the Member's features but Members can use the User's features.
 * After Signup, the User/Member will be logged in.
- * Logged in Users are directed to the homepage.
- * Logged in Members are directed to their account dashboard.
+    * Logged in Users are directed to the homepage.
+    * Logged in Members are directed to their account dashboard.
+* Users and Members will be allowed to edit and delete their profile.
 
-1. Members/Profiles
-Create a User or Employee
-Read a User or Employee
-Update a User or Employee
-Delete a User
+## Films
+* Member accounts will have the ability to:
+    * Add a film to the site.
+    * Update a film on the site.
+    * Delete a film from the site.
+* All accounts will be able to view the film's details.
 
-2. Films
-Create a Film - Only for Employee Accounts
-Read a Film
-Update a Film - Only for Employee Accounts
-Delete a Film - Only for Employee Accounts
+## Lists
+* All accounts will have the ability to:
+    * Create a list.
+    * Update a list (Add films to the list, edit list details and remove films from the list).
+    * Delete a list
+* Only accounts who made the list will be able to view the list if the list is private.
+* If the list is private, the list will appear in the Lists section of the site.
 
-3. Lists
-Create a List
-Read a List
-Update a List
-Delete a List
+## Likes
+* All accounts will have the ability to:
+    * Like a Film.
+    * View the amount of Likes a Film has.
+* Only accounts who have made a Like will have the ability to:
+    * Remove their Like.
 
-=================
+# BONUSES
 
-4. Likes
-Create a Like
-Read a Like
-Delete a Like
+## Watched
+* All accounts will have the ability to:
+    * Watched a Film.
+    * View the amount of Watches a Film has.
+* Only accounts who have made a Like will have the ability to:
+    * Remove their Watched.
 
-5. Watched
-Create a Watched
-Read a Watched
-Delete a Watched
+## Watchlist
+On account creation, a watchlist will be created. It will be similar to a List.
+* All accounts will have the ability to:
+    * Add a film to their watchlist.
+    * Remove a film from their watchlist.
+    * Edit the watchlist. (Make the watchlist public or private and clear the watchlist.)
 
-==================
-
-6. Shows
-Create a Show - Only for Employee Accounts
-Read a Show
-Update a Show - Only for Employee Accounts
-Delete a Show - Only for Employee Accounts
-
--- Alike --
-
-7. Directors
-
-8. Actors
-
-9. Writers
-
-10. Executive Producers
-
-11. Producers
-
--- ----- --
-
-12. Reviews
-Create a Review
-Read a Review
-Update a Review
-Delete a Review
+## Shows
+* Member accounts will have the ability to:
+    * Add a show to the site.
+    * Update a show on the site.
+    * Delete a show from the site.
+* All accounts will be able to view the show's details.
