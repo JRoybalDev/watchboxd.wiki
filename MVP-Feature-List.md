@@ -1,3 +1,17 @@
+# MVP Feature List
+
+## Watchboxd, a Letterboxd clone, is a website where users can view film information, create watch lists and like films.
+
+### > New Profile Creation (Users and Members)
+#### Users are account types that can view the site, create watch lists and like films. (Normal user account)
+#### Members are account types that can add films to the site and change other film's details. (Admin account)
+* Users and Members can sign up, login and logout.
+* Users and Members can use a demo login to try the site.
+* Users can't use any of the Member's features but Members can use the User's features.
+* After Signup, the User/Member will be logged in.
+* * Logged in Users are directed to the homepage.
+* * Logged in Members are directed to their account dashboard.
+
 1. Members/Profiles
 Create a User or Employee
 Read a User or Employee
