@@ -1,6 +1,6 @@
 # **Database Diagram**
 
-![Database Diagram](https://i.imgur.com/Q1ZD6wN.png)
+![Database Diagram](https://i.imgur.com/8wMDjzX.png)
 
 # **Database Tables**
 
