@@ -9,8 +9,8 @@
 * Users and Members can use a demo login to try the site.
 * Users can't use any of the Member's features but Members can use the User's features.
 * After Signup, the User/Member will be logged in.
-* * Logged in Users are directed to the homepage.
-* * Logged in Members are directed to their account dashboard.
+ * Logged in Users are directed to the homepage.
+ * Logged in Members are directed to their account dashboard.
 
 1. Members/Profiles
 Create a User or Employee
