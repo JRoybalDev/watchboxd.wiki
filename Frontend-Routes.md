@@ -11,15 +11,15 @@ This page displays all the films.
 * `GET /films/{film_id}` view a single film
 
 ## `/lists`
-This page displays all the lists across all the users and members. (Creating and deleting a list will use modals.)
+This page displays all the lists across all the users. (Creating and deleting a list will use modals.)
 * `GET /lists` view all the lists
 * `GET /lists/{list_id}` view a single list
 * `PUT /lists/{list_id}` edit a list
 
 ## `/members`
-This page displays all the users and members on the site.
-* `GET /members` view all the members
-* `GET /members/{member_id}` view a specific member
+This page displays all the users on the site.
+* `GET /members` view all the users
+* `GET /members/{member_id}` view a specific user
 
 ## `/profile`
 This pages displays the current user's profile where most of their public information can be found.
@@ -36,7 +36,7 @@ This page displays the current user's likes.
 * `GET /likes`
 
 ## `/dashboard`
-This page displays a dashboard ONLY if the user's account type is a Member.
+This page displays a dashboard for the Current User.
 * `GET /dashboard` view the dashboard of the current user
 * `GET /dashboard/films` view all the current user's added films
 * `POST /dashboard/film` button on the dashboard to add a film to the site
