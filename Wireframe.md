@@ -30,6 +30,8 @@
 ![](https://i.imgur.com/qxEBjfL.png)
 ## FILM DETAILS
 ![](https://i.imgur.com/E2bkcJn.png)
+## CREATE A FILM PAGE/UPDATE A FILM PAGE
+![](https://i.imgur.com/8TNzix1.png)
 
 
 ***
