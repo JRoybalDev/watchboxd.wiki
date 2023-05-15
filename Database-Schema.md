@@ -13,7 +13,6 @@
 | last_name   | string    | not null                  |
 | email       | string    | not null                  |
 | password    | string    | not null                  |
-| account_type| boolean   | not null                  |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
