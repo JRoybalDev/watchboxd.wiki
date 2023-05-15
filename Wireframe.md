@@ -5,3 +5,5 @@
 ![](https://i.imgur.com/pbYq0Pn.png)
 ### Landing Page (With Signup Modal)
 ![](https://i.imgur.com/XTljvor.png)
+## Landing Page (Logged In)
+![](https://i.imgur.com/QftPFyK.png)
