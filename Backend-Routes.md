@@ -23,6 +23,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * `/users`
     * `GET /users` view all the users
+    * `GET /users/watchlist` view the current user's watchlist
     * `GET /users/{user_id}` view a specific user by id
     * `POST /users` create a new user
     * `PUT /users` update the current user
