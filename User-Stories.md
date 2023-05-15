@@ -28,6 +28,79 @@
     * While on any page of the site: 
         * I can log out of my account and be redirected to the landing page.
 
+## Films
+### Create Films
+* I want to be able to create new Films to add to the site.
+    * When I'm on the `/dashboard/film` page:
+        * I can prepare and create a new film.
+            * If the movie already exists, I should see an error stating so.
+    * When I enter invalid data on the create film form: 
+        * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries. 
+
+### Viewing Films
+* I want to be able to view all the films on the site when I go to `/films`.
+    * All the films will be displayed in a grid so I can see all of their cover photos.
+* I want to be able to view a single film when I go to `/films/{film_id}`.
+    * When viewing a specific film, I will want to see details about the film as well as the amount of likes, watches and lists the film was added to.
+* I want to be able to view all the films I created when I go to `/dashboard/films`.
+
+### Updating Films
+* I want to be able to edit the films I added to the site by clicking an edit button associated with the Section.
+    * When I'm on the `/dashboard/film/{film_id}` page of the dashboard:
+        * I can click "Edit" to make permanent changes to Films I created.
+    * When I enter invalid data on the update film form: 
+        * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries. 
+
+### Deleting Films
+* I want to be able to delete my films by clicking a delete button associated with the Section.
+    * When I'm on the `/dashboard/film/{film_id}` page of the dashboard:
+        * I can click "Delete" to permanently delete a Film I have created.
+
+## Lists
+### Create Lists
+* I want to be able to create new Lists.
+    * When I'm on the `/lists` page:
+        * I can create a new list.
+            * I want to be able to add films, add a description and specify a visibility option (public or private).
+    * When I enter invalid data on the list create form: 
+        * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries. 
+    * After creating a new list, I want to be brought to the new list using the id of the new list.
+
+### Viewing Lists
+* I want to be able to view Lists and the films within the Lists.
+    * When I'm on the `/lists` page:
+        * I can view all the public lists that are on the site.
+    * When I'm on the `/lists/{list_id}` page:
+        * I can view a specific list by it's id.
+            * If that list is private, I will receive a error stating that it is a private list.
+    * When I'm on the `/profile/lists` page:
+        * I can view all of the lists that I have created.
+
+### Updating Lists
+* I want to be able to edit my Lists by clicking an Edit button when on the the specific list.
+    * When I'm on the `/lists/{list_id}` page:
+        * I can click "Edit" to make changes to a preexisting list.
+            * When editing, I can change the list name, list's description and add/remove films from the list.
+    * When I enter invalid data on the create film form: 
+        * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries. 
+
+### Deleting Lists
+* I want to be able to delete my lists by clicking a delete button associated with the List.
+    * When I'm on `/lists/{list_id}`:
+        * I can click "Delete" to permanently delete a Film I have created.
+
+## Likes
+
+
+# BONUSES
+
+## Watched
+
+## Watchlist
+
+
+
+
 
 
 
