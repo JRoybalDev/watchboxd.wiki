@@ -11,7 +11,10 @@
 ***
 
 # PROFILE PAGE
-## ![](https://i.imgur.com/7H2jVTJ.png)
+## ![](https://i.imgur.com/Nq76EDc.png)
+## PROFILE SETTINGS
+![](https://i.imgur.com/X6XlhnK.png)
+
 
 
 
