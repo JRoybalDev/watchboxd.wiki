@@ -16,7 +16,6 @@ This page displays all the lists across all the users. (Creating and deleting a 
 * `GET /lists/{list_id}` view a single list
 * `POST /lists` create a list
 * `PUT /lists/{list_id}` edit a list
-* `DELETE /lists/{list_id)` delete a list
 
 ## `/members`
 This page displays all the users on the site.
@@ -43,4 +42,3 @@ This page displays a dashboard for the Current User.
 * `GET /dashboard/films` view all the current user's added films
 * `POST /dashboard/film` button on the dashboard to add a film to the site
 * `PUT /dashboard/film/{film_id}` button on a film tile to edit an existing film
-* `DELETE /dashboard/film/{film_id}` button to delete an existing film
