@@ -32,7 +32,7 @@
 | updated_at  | datetime  | not null                  |
 
 * `details_id` references `film_details.id` table
-* `member_id` references `users.id` table
+* `user_id` references `users.id` table
 
 ## `film_details`
 | column name | data type | details                   |
