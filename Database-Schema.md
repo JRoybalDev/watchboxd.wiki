@@ -27,7 +27,7 @@
 | director    | string    | not null                  |
 | genre       | string    | not null                  |
 | details_id  | integer   | not null, foreign key     |
-| member_id   | integer   | not null, foreign key     |
+| user_id     | integer   | not null, foreign key     |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
