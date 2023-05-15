@@ -24,6 +24,7 @@
 | title       | string    | not null                  |
 | year        | integer   | not null                  |
 | description | string    | not null                  |
+| trailer_url | string    | not null                  |
 | director    | string    | not null                  |
 | genre       | string    | not null                  |
 | details_id  | integer   | not null, foreign key     |
