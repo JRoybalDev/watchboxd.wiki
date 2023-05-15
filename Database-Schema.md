@@ -1,6 +1,6 @@
 # **Database Diagram**
 
-![Database Diagram](https://i.imgur.com/Uoe1jgK.png)
+![Database Diagram](https://i.imgur.com/0FmNbTA.png)
 
 # **Database Tables**
 
@@ -23,8 +23,9 @@
 | title       | string    | not null                  |
 | year        | integer   | not null                  |
 | description | string    | not null                  |
+| background_img_url | string | not null |
 | trailer_url | string    | not null                  |
-| title_url   | string    | not null                  |
+| tile_img_url   | string    | not null                  |
 | director    | string    | not null                  |
 | genre       | string    | not null                  |
 | details_id  | integer   | not null, foreign key     |
