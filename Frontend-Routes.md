@@ -14,7 +14,9 @@ This page displays all the films.
 This page displays all the lists across all the users. (Creating and deleting a list will use modals.)
 * `GET /lists` view all the lists
 * `GET /lists/{list_id}` view a single list
+* `POST /lists` create a list
 * `PUT /lists/{list_id}` edit a list
+* `DELETE /lists/{list_id)` delete a list
 
 ## `/members`
 This page displays all the users on the site.
