@@ -38,7 +38,7 @@ This page displays the current user's likes.
 ## `/dashboard`
 This page displays a dashboard ONLY if the user's account type is a Member.
 * `GET /dashboard` view the dashboard of the current user
-* `GET /dashboard/films/ view all the current user's added films
+* `GET /dashboard/films` view all the current user's added films
 * `POST /dashboard/film` button on the dashboard to add a film to the site
 * `PUT /dashboard/film/{film_id}` button on a film tile to edit an existing film
 * `DELETE /dashboard/film/{film_id}` button to delete an existing film
