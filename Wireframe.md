@@ -10,17 +10,17 @@
 
 ***
 
-# PROFILE PAGE
+# USER PROFILE PAGE
 ## ![](https://i.imgur.com/Nq76EDc.png)
 ## PROFILE SETTINGS (GENERAL)
 ![](https://i.imgur.com/X6XlhnK.png)
 ## PROFILE SETTINGS (AVATAR)
 ![](https://i.imgur.com/VzWh9Q4.png)
-## LISTS
+## USER LISTS
 ![](https://i.imgur.com/hep4PFJ.png)
-## LIKES
+## USER LIKES
 ![](https://i.imgur.com/qRtuTq3.png)
-## FILMS
+## USER FILMS
 ![](https://i.imgur.com/pUGhHIX.png)
 
 
