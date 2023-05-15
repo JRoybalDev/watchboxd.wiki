@@ -1,7 +1,7 @@
 # watchbox Wireframe
 
 ***
-
+# LANDING PAGE
 ## Landing Page (Logged out/No account)
 ![](https://i.imgur.com/CgtfHjq.png)
 ### Landing Page (With Login Modal)
@@ -12,3 +12,5 @@
 ![](https://i.imgur.com/QftPFyK.png)
 
 ***
+
+
