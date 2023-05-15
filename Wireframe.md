@@ -27,14 +27,34 @@
 ***
 
 # FILMS
+![](https://i.imgur.com/qxEBjfL.png)
+## FILM DETAILS
+![](https://i.imgur.com/E2bkcJn.png)
+
+
+***
+
+# MEMBERS
+![](https://i.imgur.com/xNShB2O.png)
+
+
+***
+
+# LISTS
+## LISTS OF ALL THE USERS (IF PUBLIC)
+![](https://i.imgur.com/HECH8uv.png)
+## CREATE A LIST PAGE
+![](https://i.imgur.com/e91RBkT.png)
+## UPDATE A LIST MODAL
+![](https://i.imgur.com/jFg5XsW.png)
+
+***
 
 
 
 # BONUSES
 ## WATCHLIST (BONUS)
 ![](https://i.imgur.com/0lFXWYA.png)
-
-
 
 
 
