@@ -12,8 +12,19 @@
 
 # PROFILE PAGE
 ## ![](https://i.imgur.com/Nq76EDc.png)
-## PROFILE SETTINGS
+## PROFILE SETTINGS (GENERAL)
 ![](https://i.imgur.com/X6XlhnK.png)
+## PROFILE SETTINGS (AVATAR)
+![](https://i.imgur.com/VzWh9Q4.png)
+## WATCHLIST
+![](https://i.imgur.com/0lFXWYA.png)
+## LISTS
+![](https://i.imgur.com/hep4PFJ.png)
+## LIKES
+![](https://i.imgur.com/qRtuTq3.png)
+## FILMS
+![](https://i.imgur.com/pUGhHIX.png)
+
 
 
 
