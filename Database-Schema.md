@@ -1,6 +1,6 @@
 # **Database Diagram**
 
-![Database Diagram](https://i.imgur.com/1nRya51.png)
+![Database Diagram](https://i.imgur.com/JbKsp3g.png)
 
 # **Database Tables**
 
@@ -37,12 +37,10 @@
 | tile_img_url   | string    | not null                  |
 | director    | string    | not null                  |
 | genre       | string    | not null                  |
-| details_id  | integer   | not null, foreign key     |
 | user_id     | integer   | not null, foreign key     |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
-* `details_id` references `film_details.id` table
 * `user_id` references `users.id` table
 
 ### Films Routes
