@@ -17,6 +17,14 @@
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
+### Users Routes
+* `GET /api/users` view all the users
+* `GET /api/users/watchlist` view the current user's watchlist
+* `GET /api/users/{user_id}` view a specific user by id
+* `POST /api/users` create a new user
+* `PUT /api/users` update the current user
+* `DELETE /api/users` delete the current user
+
 ## `films`
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
@@ -37,6 +45,12 @@
 * `details_id` references `film_details.id` table
 * `user_id` references `users.id` table
 
+### Films Routes
+* `GET /api/films` view all films
+* `POST /api/films` add a new film to site
+* `PUT /api/films/{film_id}` update a film's details
+* `DELETE /api/films/{film_id}` delete a film by id
+
 ## `film_details`
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
@@ -46,6 +60,9 @@
 | language    | string    | not null                  |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
+
+### Film Details Routes
+* `GET /api/films/{film_id}` view film by id
 
 ## `lists`
 | column name | data type | details                   |
@@ -60,6 +77,13 @@
 
 * `user_id` references `users.id` table
 * `film_id` references `films.id` table
+
+### Lists Routes
+* `GET /api/lists` view all lists
+* `GET /api/lists/{list_id}` view list by id
+* `POST /api/lists` create a new list
+* `PUT /api/lists/{list_id}` update a list by id
+* `DELETE /api/lists/{list_id}` delete a list by id
 
 ## `film_lists`
 | column name | data type | details                   |
@@ -96,3 +120,9 @@
 
 * `user_id` references `users.id` table
 * `film_id` references `films.id` table
+
+### Likes Routes
+* `GET /api/likes` view all of the current user's likes
+* `GET /api/likes/{like_id}` view the current user's like by id
+* `POST /api/likes/{film_id}` create a like for the film the current user selected
+* `DELETE /api/likes/{film_id}` delete a like for the film the current user selected
