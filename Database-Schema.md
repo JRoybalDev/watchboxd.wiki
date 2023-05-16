@@ -1,6 +1,6 @@
 # **Database Diagram**
 
-![Database Diagram](https://i.imgur.com/rkL9ehq.png)
+![Database Diagram](https://i.imgur.com/1nRya51.png)
 
 # **Database Tables**
 
@@ -97,7 +97,7 @@
 * `film_id` references `films.id` table
 * `list_id` references `lists.id` table
 
-## `want_to_watches`
+## `films_to_watch`
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
