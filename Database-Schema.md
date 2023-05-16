@@ -1,6 +1,6 @@
 # **Database Diagram**
 
-![Database Diagram](https://i.imgur.com/r047RdD.png)
+![Database Diagram](https://i.imgur.com/BiPbVOS.png)
 
 # **Database Tables**
 
@@ -11,6 +11,7 @@
 | id          | integer   | not null, primary key     |
 | first_name  | string    | not null                  |
 | last_name   | string    | not null                  |
+| username    | string    | not null                  |
 | email       | string    | not null                  |
 | password    | string    | not null                  |
 | created_at  | datetime  | not null                  |
