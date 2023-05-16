@@ -107,33 +107,33 @@
 
 # BONUSES
 
-## Watched (Similar to Likes)
-### Add a Watched to a Film
-* I want to be able to add a Watched to a Film.
+## Want to Watch(Similar to Likes)
+### Add a Want to Watch to a Film
+* I want to be able to add a Want to Watch to a Film.
     * When I'm on the `/films/{film_id}` page:
-        * I want to see a tile that shows a icon that allows me to add a Watched to the film.
+        * I want to see a tile that shows a icon that allows me to add a Want to Watch to the film.
 
-### Viewing Likes
-* I want to be able to view all the films that I liked.
+### Viewing Want to Watches
+* I want to be able to view all the films that I Want to Watch.
     * When I'm on the `/watchlist` page:
-        * I want to be able to see all of the films that I have watched.
+        * I want to be able to see all of the films that I Want to Watch.
 
-### Removing a Like from a Film
-* I want to be able to remove my likes associated with the Film.
+### Removing a Want to Watch from a Film
+* I want to be able to remove my Want to Watch associated with the Film.
     * When I'm on the `/films/{film_id}` page:
-        * I can click on the icon to remove my Watched from a Film.
+        * I can click on the icon to remove my Want to Watch from a Film.
     * When I'm on the `/watchlist` page:
-        * I can click on one of the films that I've watched which will take me to `/films/{film_id}`:  
-            * Here I can click on the icon to remove my Watched from a Film. 
+        * I can click on one of the films that I Want to Watch which will take me to `/films/{film_id}`:  
+            * Here I can click on the icon to remove my Want to Watch from a Film. 
 
 ## Watchlist
 ### Creating a Watchlist
 * A Watchlist is automatically created when I make my account.
 
 ### Viewing a Watchlist
-* I want to be able to view all the films that I have watched.
+* I want to be able to view all the films that I want to watch.
     * When I'm on the `/watchlist` page:
-        * I want to be able to see all of the films that I have watched.
+        * I want to be able to see all of the films that I Want to Watch.
         * When I click on them, it should direct me to `/films/{film_id}`
 
 ### Editing a Watchlist
