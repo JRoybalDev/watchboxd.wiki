@@ -35,18 +35,18 @@ Users can view the site, create watch lists, like films, add films to the site a
 
 # BONUSES
 
-## Watched
+## Want to Watch
 * Users will have the ability to:
-    * Create a Watched for a Film.
-    * View the amount of Watches a Film has.
-* Only users who have made a Watched will have the ability to:
-    * Remove their Watched.
+    * Create a Want to Watch for a Film.
+    * View the Films they have created a Want to Watch for.
+* Only users who have made a Want to Watch will have the ability to:
+    * Remove their Want to Watch.
 
 ## Watchlist
 On user creation, a watchlist will be created. It will be similar to a List.
 * Users will have the ability to:
-    * Add a film to their watchlist.
-    * Remove a film from their watchlist.
+    * Add a film to their watchlist (By adding a Want to Watch to a film).
+    * Remove a film from their watchlist (By removing a Want to Watch from a film).
     * Edit the watchlist. (Make the watchlist public or private and clear the watchlist.)
 
 ## Shows
