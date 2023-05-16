@@ -97,7 +97,7 @@
 * `film_id` references `films.id` table
 * `list_id` references `lists.id` table
 
-## `films_watched`
+## `want_to_watches`
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
