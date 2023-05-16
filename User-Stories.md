@@ -90,14 +90,59 @@
         * I can click "Delete" to permanently delete a Film I have created.
 
 ## Likes
+### Add a Like to a Film
+* I want to be able to add a like to a Film.
+    * When I'm on the `/films/{film_id}` page:
+        * I want to see a tile that shows a Like or Heart icon that allows me to add a like to the film.
 
+### Viewing Likes
+* I want to be able to view all the films that I liked.
+    * When I'm on the `/likes` page:
+        * I want to be able to see all of the films that I have liked.
+
+### Removing a Like from a Film
+* I want to be able to remove my likes associated with the Film.
+    * When I'm on the `/films/{film_id}` page of the dashboard:
+        * I can click on the Like or Heart icon to remove my Like from a Film.
 
 # BONUSES
 
-## Watched
+## Watched (Similar to Likes)
+### Add a Watched to a Film
+* I want to be able to add a Watched to a Film.
+    * When I'm on the `/films/{film_id}` page:
+        * I want to see a tile that shows a icon that allows me to add a Watched to the film.
+
+### Viewing Likes
+* I want to be able to view all the films that I liked.
+    * When I'm on the `/watchlist` page:
+        * I want to be able to see all of the films that I have watched.
+
+### Removing a Like from a Film
+* I want to be able to remove my likes associated with the Film.
+    * When I'm on the `/films/{film_id}` page:
+        * I can click on the icon to remove my Watched from a Film.
+    * When I'm on the `/watchlist` page:
+        * I can click on one of the films that I've watched which will take me to `/films/{film_id}`:  
+            * Here I can click on the icon to remove my Watched from a Film. 
 
 ## Watchlist
+### Creating a Watchlist
+* A Watchlist is automatically created when I make my account.
 
+### Viewing a Watchlist
+* I want to be able to view all the films that I have watched.
+    * When I'm on the `/watchlist` page:
+        * I want to be able to see all of the films that I have watched.
+        * When I click on them, it should direct me to `/films/{film_id}`
+
+### Editing a Watchlist
+* I want to be able to edit my watchlist:
+    * When I'm on the `/watchlist` page:
+        * I want to be able to see two buttons:
+            * A button to make the list either public or private.
+            * A button to clear the entire watchlist.
+        * I want to be able to see a search field that allows me to easily add a film to the watchlist without having to go to the film's detail page.
 
 
 
