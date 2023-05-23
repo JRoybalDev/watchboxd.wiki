@@ -35,10 +35,3 @@ This page displays a watchlist that belongs to the current user. Similar to a li
 ## `/likes`
 This page displays the current user's likes.
 * `GET /likes`
-
-## `/dashboard`
-This page displays a dashboard for the Current User.
-* `GET /dashboard` view the dashboard of the current user
-* `GET /dashboard/films` view all the current user's added films
-* `POST /dashboard/film` button on the dashboard to add a film to the site
-* `PUT /dashboard/film/{film_id}` button on a film tile to edit an existing film
