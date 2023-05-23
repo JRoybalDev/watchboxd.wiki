@@ -26,14 +26,14 @@ Users can view the site, create watch lists, like films, add films to the site a
 * Only users who made the list will be able to view the list if the list is private.
 * If the list is NOT private, the list will appear in the Lists section of the site.
 
+# BONUSES
+
 ## Likes
 * Users will have the ability to:
     * Like a Film.
     * View the amount of Likes a Film has.
 * Only users who have made a Like will have the ability to:
     * Remove their Like.
-
-# BONUSES
 
 ## Want to Watch
 * Users will have the ability to:
@@ -48,6 +48,8 @@ On user creation, a watchlist will be created. It will be similar to a List.
     * Add a film to their watchlist (By adding a Want to Watch to a film).
     * Remove a film from their watchlist (By removing a Want to Watch from a film).
     * Edit the watchlist. (Make the watchlist public or private and clear the watchlist.)
+
+# EXTRAS
 
 ## Shows
 * Users will have the ability to:
