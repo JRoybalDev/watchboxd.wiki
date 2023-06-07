@@ -8,7 +8,7 @@ This web app uses the following API routes to dynamically update the page to cre
     * `PUT /api/films/{film_id}` update a film's details
     * `DELETE /api/films/{film_id}` delete a film by id
 
-* `LISTS
+* LISTS
     * `GET /api/lists` view all lists
     * `GET /api/lists/{list_id}` view list by id
     * `POST /api/lists` create a new list
